@@ -1,0 +1,1058 @@
+[
+  {
+    "ContainingType": "AOFPro1.API.Controllers.AdminController",
+    "Method": "GetIstatistikler",
+    "RelativePath": "api/Admin/Istatistikler",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.AlgoritmaController",
+    "Method": "GetOzet",
+    "RelativePath": "api/Algoritma/Ozet",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.AlgoritmaController",
+    "Method": "GetSinifRaporu",
+    "RelativePath": "api/Algoritma/SinifRaporu",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.AlgoritmaController",
+    "Method": "TumOturumlariDagit",
+    "RelativePath": "api/Algoritma/TumOturumlariDagit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.AuthController",
+    "Method": "AdminLogin",
+    "RelativePath": "api/Auth/AdminLogin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AOFPro1.API.Controllers.AdminLoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AOFPro1.API.Controllers.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.BinaController",
+    "Method": "BinaAra",
+    "RelativePath": "api/Bina/Ara",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "kelime",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.BinaController",
+    "Method": "GetBina",
+    "RelativePath": "api/Bina/Detay/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.BinaController",
+    "Method": "BinaEkle",
+    "RelativePath": "api/Bina/Ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "yeniBina",
+        "Type": "AOFPro1.API.Models.Binalar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.BinaController",
+    "Method": "BinaGuncelle",
+    "RelativePath": "api/Bina/Guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "guncelBina",
+        "Type": "AOFPro1.API.Models.Binalar",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.BinaController",
+    "Method": "GetBinalar",
+    "RelativePath": "api/Bina/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.BinaController",
+    "Method": "BinaSil",
+    "RelativePath": "api/Bina/Sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DerslerController",
+    "Method": "GetDers",
+    "RelativePath": "api/Dersler/Detay/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DerslerController",
+    "Method": "DersEkle",
+    "RelativePath": "api/Dersler/Ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "yeniDers",
+        "Type": "AOFPro1.API.Models.Dersler",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DerslerController",
+    "Method": "DersGuncelle",
+    "RelativePath": "api/Dersler/Guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "guncelDers",
+        "Type": "AOFPro1.API.Models.Dersler",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DerslerController",
+    "Method": "GetDersler",
+    "RelativePath": "api/Dersler/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DerslerController",
+    "Method": "DersSil",
+    "RelativePath": "api/Dersler/Sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DuyurularController",
+    "Method": "GetAktifDuyurular",
+    "RelativePath": "api/Duyurular/AktifDuyurular",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DuyurularController",
+    "Method": "GetDuyuru",
+    "RelativePath": "api/Duyurular/Detay/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DuyurularController",
+    "Method": "DuyuruEkle",
+    "RelativePath": "api/Duyurular/Ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "yeniDuyuru",
+        "Type": "AOFPro1.API.Models.Duyurular",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DuyurularController",
+    "Method": "DuyuruGuncelle",
+    "RelativePath": "api/Duyurular/Guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "guncelDuyuru",
+        "Type": "AOFPro1.API.Models.Duyurular",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DuyurularController",
+    "Method": "GetTumDuyurular",
+    "RelativePath": "api/Duyurular/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.DuyurularController",
+    "Method": "DuyuruSil",
+    "RelativePath": "api/Duyurular/Sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.FinansController",
+    "Method": "GetOdemeler",
+    "RelativePath": "api/Finans/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.FinansController",
+    "Method": "OdemeYap",
+    "RelativePath": "api/Finans/OdemeYap/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "AOFPro1.API.Controllers.FinansController\u002BOdemeIslemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.FinansController",
+    "Method": "GetOzet",
+    "RelativePath": "api/Finans/Ozet",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.FinansController",
+    "Method": "TahakkukOlustur",
+    "RelativePath": "api/Finans/TahakkukOlustur",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.GozetmenlerController",
+    "Method": "GetAtamalarim",
+    "RelativePath": "api/Gozetmenler/Atamalarim/{gozetmenId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "gozetmenId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.GozetmenlerController",
+    "Method": "GetGozetmen",
+    "RelativePath": "api/Gozetmenler/Detay/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.GozetmenlerController",
+    "Method": "GozetmenEkle",
+    "RelativePath": "api/Gozetmenler/Ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Tckn",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Telefon",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Sifre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Soyad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Unvan",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "KurumSicilNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BankaAdi",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Iban",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "VergiDairesi",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "VergiKimlikNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Adres",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ProfilFoto",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.GozetmenlerController",
+    "Method": "GozetmenGuncelle",
+    "RelativePath": "api/Gozetmenler/Guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Tckn",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Telefon",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Sifre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Soyad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Unvan",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "KurumSicilNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BankaAdi",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Iban",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "VergiDairesi",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "VergiKimlikNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Adres",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ProfilFoto",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.GozetmenlerController",
+    "Method": "GetGozetmenler",
+    "RelativePath": "api/Gozetmenler/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.GozetmenlerController",
+    "Method": "GozetmenSil",
+    "RelativePath": "api/Gozetmenler/Sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "GetBolumVeDersler",
+    "RelativePath": "api/Ogrenciler/BolumVeDersleriGetir",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "GetOgrenciDetay",
+    "RelativePath": "api/Ogrenciler/Detay/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "OgrenciEkle",
+    "RelativePath": "api/Ogrenciler/Ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Tckn",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Telefon",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Sifre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "OgrenciNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Soyad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BolumId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "EngelliMi",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "SecilenDersIds",
+        "Type": "System.Collections.Generic.List\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ProfilFoto",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "OgrenciGuncelle",
+    "RelativePath": "api/Ogrenciler/Guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Tckn",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Telefon",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Sifre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "OgrenciNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Ad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Soyad",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "BolumId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "EngelliMi",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "SecilenDersIds",
+        "Type": "System.Collections.Generic.List\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ProfilFoto",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "GetOgrenciler",
+    "RelativePath": "api/Ogrenciler/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "GetPortalSinavlarim",
+    "RelativePath": "api/Ogrenciler/PortalSinavlarim/{ogrenciId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ogrenciId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "ProfilGuncelle",
+    "RelativePath": "api/Ogrenciler/ProfilGuncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Telefon",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ProfilFoto",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "EngelTuru",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "OzelGereksinimTalebi",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.OgrencilerController",
+    "Method": "OgrenciSil",
+    "RelativePath": "api/Ogrenciler/Sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SinavOturumlariController",
+    "Method": "GetOturum",
+    "RelativePath": "api/SinavOturumlari/Detay/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SinavOturumlariController",
+    "Method": "OturumEkle",
+    "RelativePath": "api/SinavOturumlari/Ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AOFPro1.API.DTOs.SinavOturumIslemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SinavOturumlariController",
+    "Method": "OturumGuncelle",
+    "RelativePath": "api/SinavOturumlari/Guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "AOFPro1.API.DTOs.SinavOturumIslemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SinavOturumlariController",
+    "Method": "GetOturumlar",
+    "RelativePath": "api/SinavOturumlari/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SinavOturumlariController",
+    "Method": "OturumSil",
+    "RelativePath": "api/SinavOturumlari/Sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SinavOturumlariController",
+    "Method": "GetDersler",
+    "RelativePath": "api/SinavOturumlari/TumDersler",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SiniflarController",
+    "Method": "GetSinif",
+    "RelativePath": "api/Siniflar/Detay/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SiniflarController",
+    "Method": "SinifEkle",
+    "RelativePath": "api/Siniflar/Ekle",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "AOFPro1.API.DTOs.SinifIslemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SiniflarController",
+    "Method": "SinifGuncelle",
+    "RelativePath": "api/Siniflar/Guncelle/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "AOFPro1.API.DTOs.SinifIslemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SiniflarController",
+    "Method": "GetSiniflar",
+    "RelativePath": "api/Siniflar/Listele",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.SiniflarController",
+    "Method": "SinifSil",
+    "RelativePath": "api/Siniflar/Sil/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.YoklamaController",
+    "Method": "GetYoklamaListesi",
+    "RelativePath": "api/Yoklama/Liste/{oturumId}/{sinifId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oturumId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "sinifId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AOFPro1.API.Controllers.YoklamaController",
+    "Method": "GetYoklamaSiniflari",
+    "RelativePath": "api/Yoklama/SiniflariGetir",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

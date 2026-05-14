@@ -1,0 +1,401 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\algoritmacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\algoritmacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\ogrencilercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\ogrencilercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\sinavoturumlaricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\sinavoturumlaricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\binacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\binacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\gozetmenlercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\gozetmenlercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\dtos\\gozetmenislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\dtos\\gozetmenislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\siniflarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\siniflarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\dtos\\ogrenciprofilguncelledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\dtos\\ogrenciprofilguncelledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\dtos\\ogrenciislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\dtos\\ogrenciislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\aofpro1.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\aofpro1.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\yoklamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\yoklamacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\models\\aofdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\models\\aofdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\models\\oturumdersleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\models\\oturumdersleri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\dtos\\sinavoturumislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\dtos\\sinavoturumislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\finanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\finanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\dtos\\sinifislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\dtos\\sinifislemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\duyurularcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\duyurularcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|c:\\users\\mstfa\\source\\repos\\aofpro1.api\\aofpro1.api\\controllers\\derslercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A0A22A4-45FA-4669-894B-CA2178DFD73A}|AOFPro1.API\\AOFPro1.API.csproj|solutionrelative:aofpro1.api\\controllers\\derslercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GozetmenlerController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\GozetmenlerController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\GozetmenlerController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\GozetmenlerController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\GozetmenlerController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAiwMAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:44:08.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BinaController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\BinaController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\BinaController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\BinaController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\BinaController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAA2wHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:36:22.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SinavOturumlariController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\SinavOturumlariController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\SinavOturumlariController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\SinavOturumlariController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\SinavOturumlariController.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAYwKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:45:27.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlgoritmaController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\AlgoritmaController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\AlgoritmaController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\AlgoritmaController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\AlgoritmaController.cs",
+              "ViewState": "AgIAADMBAAAAAAAAAAAUwEQBAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:17:15.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OgrencilerController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\OgrencilerController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\OgrencilerController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\OgrencilerController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\OgrencilerController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAQwG0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:10:44.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Program.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Program.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Program.cs",
+              "RelativeToolTip": "AOFPro1.API\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:13:05.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GozetmenIslemDto.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\GozetmenIslemDto.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\DTOs\\GozetmenIslemDto.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\GozetmenIslemDto.cs",
+              "RelativeToolTip": "AOFPro1.API\\DTOs\\GozetmenIslemDto.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:43:33.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OgrenciProfilGuncelleDto.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\OgrenciProfilGuncelleDto.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\DTOs\\OgrenciProfilGuncelleDto.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\OgrenciProfilGuncelleDto.cs",
+              "RelativeToolTip": "AOFPro1.API\\DTOs\\OgrenciProfilGuncelleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T12:16:36.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SiniflarController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\SiniflarController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\SiniflarController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\SiniflarController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\SiniflarController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAuwIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:44:35.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OgrenciIslemDto.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\OgrenciIslemDto.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\DTOs\\OgrenciIslemDto.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\OgrenciIslemDto.cs",
+              "RelativeToolTip": "AOFPro1.API\\DTOs\\OgrenciIslemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:37:15.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AOFPro1.API.csproj",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\AOFPro1.API.csproj",
+              "RelativeDocumentMoniker": "AOFPro1.API\\AOFPro1.API.csproj",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\AOFPro1.API.csproj",
+              "RelativeToolTip": "AOFPro1.API\\AOFPro1.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T13:36:54.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OturumDersleri.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Models\\OturumDersleri.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Models\\OturumDersleri.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Models\\OturumDersleri.cs",
+              "RelativeToolTip": "AOFPro1.API\\Models\\OturumDersleri.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T21:50:27.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AOFPro1.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\appsettings.json",
+              "RelativeToolTip": "AOFPro1.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T12:09:09.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AofDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Models\\AofDbContext.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Models\\AofDbContext.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Models\\AofDbContext.cs",
+              "RelativeToolTip": "AOFPro1.API\\Models\\AofDbContext.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA+wEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:06:04.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAcwI4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T20:50:34.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "YoklamaController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\YoklamaController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\YoklamaController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\YoklamaController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\YoklamaController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwEMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T20:32:58.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SinavOturumIslemDto.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\SinavOturumIslemDto.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\DTOs\\SinavOturumIslemDto.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\SinavOturumIslemDto.cs",
+              "RelativeToolTip": "AOFPro1.API\\DTOs\\SinavOturumIslemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T22:43:24.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "AOFPro1.API\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T20:50:05.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FinansController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\FinansController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\FinansController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\FinansController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\FinansController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T22:53:48.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DuyurularController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\DuyurularController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\DuyurularController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\DuyurularController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\DuyurularController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAqwHkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:14:52.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SinifIslemDto.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\SinifIslemDto.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\DTOs\\SinifIslemDto.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\DTOs\\SinifIslemDto.cs",
+              "RelativeToolTip": "AOFPro1.API\\DTOs\\SinifIslemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T22:34:07.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T21:53:13.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DerslerController.cs",
+              "DocumentMoniker": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\DerslerController.cs",
+              "RelativeDocumentMoniker": "AOFPro1.API\\Controllers\\DerslerController.cs",
+              "ToolTip": "C:\\Users\\mstfa\\source\\repos\\AOFPro1.API\\AOFPro1.API\\Controllers\\DerslerController.cs",
+              "RelativeToolTip": "AOFPro1.API\\Controllers\\DerslerController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswFgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:45:07.585Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

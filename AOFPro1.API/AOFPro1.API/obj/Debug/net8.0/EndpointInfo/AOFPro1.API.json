@@ -1,0 +1,2452 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "AOFPro1.API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Admin/Istatistikler": {
+      "get": {
+        "tags": [
+          "Admin"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Algoritma/Ozet": {
+      "get": {
+        "tags": [
+          "Algoritma"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Algoritma/SinifRaporu": {
+      "get": {
+        "tags": [
+          "Algoritma"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Algoritma/TumOturumlariDagit": {
+      "post": {
+        "tags": [
+          "Algoritma"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Auth/Login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Auth/AdminLogin": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminLoginDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminLoginDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AdminLoginDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Bina/Listele": {
+      "get": {
+        "tags": [
+          "Bina"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Bina/Detay/{id}": {
+      "get": {
+        "tags": [
+          "Bina"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Bina/Ara": {
+      "get": {
+        "tags": [
+          "Bina"
+        ],
+        "parameters": [
+          {
+            "name": "kelime",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Bina/Ekle": {
+      "post": {
+        "tags": [
+          "Bina"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Binalar"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Binalar"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Binalar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Bina/Guncelle/{id}": {
+      "put": {
+        "tags": [
+          "Bina"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Binalar"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Binalar"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Binalar"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Bina/Sil/{id}": {
+      "delete": {
+        "tags": [
+          "Bina"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dersler/Listele": {
+      "get": {
+        "tags": [
+          "Dersler"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dersler/Detay/{id}": {
+      "get": {
+        "tags": [
+          "Dersler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dersler/Ekle": {
+      "post": {
+        "tags": [
+          "Dersler"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dersler"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dersler"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dersler"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dersler/Guncelle/{id}": {
+      "put": {
+        "tags": [
+          "Dersler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dersler"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dersler"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Dersler"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Dersler/Sil/{id}": {
+      "delete": {
+        "tags": [
+          "Dersler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Duyurular/AktifDuyurular": {
+      "get": {
+        "tags": [
+          "Duyurular"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Duyurular/Listele": {
+      "get": {
+        "tags": [
+          "Duyurular"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Duyurular/Detay/{id}": {
+      "get": {
+        "tags": [
+          "Duyurular"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Duyurular/Ekle": {
+      "post": {
+        "tags": [
+          "Duyurular"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Duyurular"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Duyurular"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Duyurular"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Duyurular/Guncelle/{id}": {
+      "put": {
+        "tags": [
+          "Duyurular"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Duyurular"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Duyurular"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Duyurular"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Duyurular/Sil/{id}": {
+      "delete": {
+        "tags": [
+          "Duyurular"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Finans/Ozet": {
+      "get": {
+        "tags": [
+          "Finans"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Finans/Listele": {
+      "get": {
+        "tags": [
+          "Finans"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Finans/OdemeYap/{id}": {
+      "put": {
+        "tags": [
+          "Finans"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OdemeIslemDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OdemeIslemDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/OdemeIslemDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Finans/TahakkukOlustur": {
+      "post": {
+        "tags": [
+          "Finans"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Gozetmenler/Listele": {
+      "get": {
+        "tags": [
+          "Gozetmenler"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Gozetmenler/Atamalarim/{gozetmenId}": {
+      "get": {
+        "tags": [
+          "Gozetmenler"
+        ],
+        "parameters": [
+          {
+            "name": "gozetmenId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Gozetmenler/Detay/{id}": {
+      "get": {
+        "tags": [
+          "Gozetmenler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Gozetmenler/Ekle": {
+      "post": {
+        "tags": [
+          "Gozetmenler"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Tckn": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "Telefon": {
+                    "type": "string"
+                  },
+                  "Sifre": {
+                    "type": "string"
+                  },
+                  "Ad": {
+                    "type": "string"
+                  },
+                  "Soyad": {
+                    "type": "string"
+                  },
+                  "Unvan": {
+                    "type": "string"
+                  },
+                  "KurumSicilNo": {
+                    "type": "string"
+                  },
+                  "BankaAdi": {
+                    "type": "string"
+                  },
+                  "Iban": {
+                    "type": "string"
+                  },
+                  "VergiDairesi": {
+                    "type": "string"
+                  },
+                  "VergiKimlikNo": {
+                    "type": "string"
+                  },
+                  "Adres": {
+                    "type": "string"
+                  },
+                  "ProfilFoto": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Tckn": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "Telefon": {
+                  "style": "form"
+                },
+                "Sifre": {
+                  "style": "form"
+                },
+                "Ad": {
+                  "style": "form"
+                },
+                "Soyad": {
+                  "style": "form"
+                },
+                "Unvan": {
+                  "style": "form"
+                },
+                "KurumSicilNo": {
+                  "style": "form"
+                },
+                "BankaAdi": {
+                  "style": "form"
+                },
+                "Iban": {
+                  "style": "form"
+                },
+                "VergiDairesi": {
+                  "style": "form"
+                },
+                "VergiKimlikNo": {
+                  "style": "form"
+                },
+                "Adres": {
+                  "style": "form"
+                },
+                "ProfilFoto": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Gozetmenler/Guncelle/{id}": {
+      "put": {
+        "tags": [
+          "Gozetmenler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Tckn": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "Telefon": {
+                    "type": "string"
+                  },
+                  "Sifre": {
+                    "type": "string"
+                  },
+                  "Ad": {
+                    "type": "string"
+                  },
+                  "Soyad": {
+                    "type": "string"
+                  },
+                  "Unvan": {
+                    "type": "string"
+                  },
+                  "KurumSicilNo": {
+                    "type": "string"
+                  },
+                  "BankaAdi": {
+                    "type": "string"
+                  },
+                  "Iban": {
+                    "type": "string"
+                  },
+                  "VergiDairesi": {
+                    "type": "string"
+                  },
+                  "VergiKimlikNo": {
+                    "type": "string"
+                  },
+                  "Adres": {
+                    "type": "string"
+                  },
+                  "ProfilFoto": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Tckn": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "Telefon": {
+                  "style": "form"
+                },
+                "Sifre": {
+                  "style": "form"
+                },
+                "Ad": {
+                  "style": "form"
+                },
+                "Soyad": {
+                  "style": "form"
+                },
+                "Unvan": {
+                  "style": "form"
+                },
+                "KurumSicilNo": {
+                  "style": "form"
+                },
+                "BankaAdi": {
+                  "style": "form"
+                },
+                "Iban": {
+                  "style": "form"
+                },
+                "VergiDairesi": {
+                  "style": "form"
+                },
+                "VergiKimlikNo": {
+                  "style": "form"
+                },
+                "Adres": {
+                  "style": "form"
+                },
+                "ProfilFoto": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Gozetmenler/Sil/{id}": {
+      "delete": {
+        "tags": [
+          "Gozetmenler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/PortalSinavlarim/{ogrenciId}": {
+      "get": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "parameters": [
+          {
+            "name": "ogrenciId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/BolumVeDersleriGetir": {
+      "get": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/Listele": {
+      "get": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/Detay/{id}": {
+      "get": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/Ekle": {
+      "post": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Tckn": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "Telefon": {
+                    "type": "string"
+                  },
+                  "Sifre": {
+                    "type": "string"
+                  },
+                  "OgrenciNo": {
+                    "type": "string"
+                  },
+                  "Ad": {
+                    "type": "string"
+                  },
+                  "Soyad": {
+                    "type": "string"
+                  },
+                  "BolumId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "EngelliMi": {
+                    "type": "boolean"
+                  },
+                  "SecilenDersIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "format": "int32"
+                    }
+                  },
+                  "ProfilFoto": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Tckn": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "Telefon": {
+                  "style": "form"
+                },
+                "Sifre": {
+                  "style": "form"
+                },
+                "OgrenciNo": {
+                  "style": "form"
+                },
+                "Ad": {
+                  "style": "form"
+                },
+                "Soyad": {
+                  "style": "form"
+                },
+                "BolumId": {
+                  "style": "form"
+                },
+                "EngelliMi": {
+                  "style": "form"
+                },
+                "SecilenDersIds": {
+                  "style": "form"
+                },
+                "ProfilFoto": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/Guncelle/{id}": {
+      "put": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Tckn": {
+                    "type": "string"
+                  },
+                  "Email": {
+                    "type": "string"
+                  },
+                  "Telefon": {
+                    "type": "string"
+                  },
+                  "Sifre": {
+                    "type": "string"
+                  },
+                  "OgrenciNo": {
+                    "type": "string"
+                  },
+                  "Ad": {
+                    "type": "string"
+                  },
+                  "Soyad": {
+                    "type": "string"
+                  },
+                  "BolumId": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "EngelliMi": {
+                    "type": "boolean"
+                  },
+                  "SecilenDersIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "format": "int32"
+                    }
+                  },
+                  "ProfilFoto": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "Tckn": {
+                  "style": "form"
+                },
+                "Email": {
+                  "style": "form"
+                },
+                "Telefon": {
+                  "style": "form"
+                },
+                "Sifre": {
+                  "style": "form"
+                },
+                "OgrenciNo": {
+                  "style": "form"
+                },
+                "Ad": {
+                  "style": "form"
+                },
+                "Soyad": {
+                  "style": "form"
+                },
+                "BolumId": {
+                  "style": "form"
+                },
+                "EngelliMi": {
+                  "style": "form"
+                },
+                "SecilenDersIds": {
+                  "style": "form"
+                },
+                "ProfilFoto": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/ProfilGuncelle/{id}": {
+      "put": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "Email": {
+                    "type": "string"
+                  },
+                  "Telefon": {
+                    "type": "string"
+                  },
+                  "ProfilFoto": {
+                    "type": "string",
+                    "format": "binary"
+                  },
+                  "EngelTuru": {
+                    "type": "string"
+                  },
+                  "OzelGereksinimTalebi": {
+                    "type": "string"
+                  }
+                }
+              },
+              "encoding": {
+                "Email": {
+                  "style": "form"
+                },
+                "Telefon": {
+                  "style": "form"
+                },
+                "ProfilFoto": {
+                  "style": "form"
+                },
+                "EngelTuru": {
+                  "style": "form"
+                },
+                "OzelGereksinimTalebi": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Ogrenciler/Sil/{id}": {
+      "delete": {
+        "tags": [
+          "Ogrenciler"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/SinavOturumlari/TumDersler": {
+      "get": {
+        "tags": [
+          "SinavOturumlari"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/SinavOturumlari/Listele": {
+      "get": {
+        "tags": [
+          "SinavOturumlari"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/SinavOturumlari/Detay/{id}": {
+      "get": {
+        "tags": [
+          "SinavOturumlari"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/SinavOturumlari/Ekle": {
+      "post": {
+        "tags": [
+          "SinavOturumlari"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinavOturumIslemDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinavOturumIslemDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinavOturumIslemDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/SinavOturumlari/Guncelle/{id}": {
+      "put": {
+        "tags": [
+          "SinavOturumlari"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinavOturumIslemDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinavOturumIslemDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinavOturumIslemDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/SinavOturumlari/Sil/{id}": {
+      "delete": {
+        "tags": [
+          "SinavOturumlari"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Siniflar/Listele": {
+      "get": {
+        "tags": [
+          "Siniflar"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Siniflar/Detay/{id}": {
+      "get": {
+        "tags": [
+          "Siniflar"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Siniflar/Ekle": {
+      "post": {
+        "tags": [
+          "Siniflar"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinifIslemDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinifIslemDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinifIslemDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Siniflar/Guncelle/{id}": {
+      "put": {
+        "tags": [
+          "Siniflar"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinifIslemDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinifIslemDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SinifIslemDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Siniflar/Sil/{id}": {
+      "delete": {
+        "tags": [
+          "Siniflar"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Yoklama/SiniflariGetir": {
+      "get": {
+        "tags": [
+          "Yoklama"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Yoklama/Liste/{oturumId}/{sinifId}": {
+      "get": {
+        "tags": [
+          "Yoklama"
+        ],
+        "parameters": [
+          {
+            "name": "oturumId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "sinifId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AdminLoginDto": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "sifre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Binalar": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "adres": {
+            "type": "string",
+            "nullable": true
+          },
+          "iletisimNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "asansorVarMi": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "siniflars": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Siniflar"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Bolumler": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "fakulteId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "derslers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Dersler"
+            },
+            "nullable": true
+          },
+          "fakulte": {
+            "$ref": "#/components/schemas/Fakulteler"
+          },
+          "ogrencilers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Ogrenciler"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Dersler": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bolumId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kod": {
+            "type": "string",
+            "nullable": true
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "donem": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kredi": {
+            "type": "number",
+            "format": "double"
+          },
+          "akts": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bolum": {
+            "$ref": "#/components/schemas/Bolumler"
+          },
+          "ogrenciDersleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OgrenciDersleri"
+            },
+            "nullable": true
+          },
+          "sinavYerlesimleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SinavYerlesimleri"
+            },
+            "nullable": true
+          },
+          "oturums": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SinavOturumlari"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Duyurular": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "baslik": {
+            "type": "string",
+            "nullable": true
+          },
+          "icerik": {
+            "type": "string",
+            "nullable": true
+          },
+          "yayinTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "bitisTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "aktifMi": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "ekleyenKullaniciId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ekleyenKullanici": {
+            "$ref": "#/components/schemas/Kullanicilar"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Fakulteler": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "bolumlers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Bolumler"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GorevTurleri": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "tabanUcret": {
+            "type": "number",
+            "format": "double"
+          },
+          "gozetmenAtamalaris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GozetmenAtamalari"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "GozetmenAtamalari": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "oturumId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "gozetmenId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "sinifId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "gorevTuruId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "onayDurumu": {
+            "type": "string",
+            "nullable": true
+          },
+          "gorevTuru": {
+            "$ref": "#/components/schemas/GorevTurleri"
+          },
+          "gozetmen": {
+            "$ref": "#/components/schemas/Gozetmenler"
+          },
+          "gozetmenOdemeleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GozetmenOdemeleri"
+            },
+            "nullable": true
+          },
+          "oturum": {
+            "$ref": "#/components/schemas/SinavOturumlari"
+          },
+          "sinif": {
+            "$ref": "#/components/schemas/Siniflar"
+          }
+        },
+        "additionalProperties": false
+      },
+      "GozetmenOdemeleri": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "gozetmenAtamaId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "hesaplananTutar": {
+            "type": "number",
+            "format": "double"
+          },
+          "odemeDurumu": {
+            "type": "string",
+            "nullable": true
+          },
+          "odemeTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dekontNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "gozetmenAtama": {
+            "$ref": "#/components/schemas/GozetmenAtamalari"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Gozetmenler": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "soyad": {
+            "type": "string",
+            "nullable": true
+          },
+          "unvan": {
+            "type": "string",
+            "nullable": true
+          },
+          "kurumSicilNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "bankaAdi": {
+            "type": "string",
+            "nullable": true
+          },
+          "iban": {
+            "type": "string",
+            "nullable": true
+          },
+          "vergiDairesi": {
+            "type": "string",
+            "nullable": true
+          },
+          "vergiKimlikNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "adres": {
+            "type": "string",
+            "nullable": true
+          },
+          "gozetmenAtamalaris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GozetmenAtamalari"
+            },
+            "nullable": true
+          },
+          "idNavigation": {
+            "$ref": "#/components/schemas/Kullanicilar"
+          }
+        },
+        "additionalProperties": false
+      },
+      "KitapcikTurleri": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "sinavYerlesimleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SinavYerlesimleri"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Kullanicilar": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tckn": {
+            "type": "string",
+            "nullable": true
+          },
+          "sifreHash": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "telefon": {
+            "type": "string",
+            "nullable": true
+          },
+          "rolId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "aktifMi": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "profilFotoUrl": {
+            "type": "string",
+            "nullable": true
+          },
+          "sonGirisTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "olusturulmaTarihi": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "duyurulars": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Duyurular"
+            },
+            "nullable": true
+          },
+          "gozetmenler": {
+            "$ref": "#/components/schemas/Gozetmenler"
+          },
+          "ogrenciler": {
+            "$ref": "#/components/schemas/Ogrenciler"
+          },
+          "rol": {
+            "$ref": "#/components/schemas/Roller"
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginDto": {
+        "type": "object",
+        "properties": {
+          "tckn": {
+            "type": "string",
+            "nullable": true
+          },
+          "sifre": {
+            "type": "string",
+            "nullable": true
+          },
+          "rol": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OdemeIslemDto": {
+        "type": "object",
+        "properties": {
+          "dekontNo": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "OgrenciDersleri": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ogrenciId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dersId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "donemYili": {
+            "type": "string",
+            "nullable": true
+          },
+          "donemTipi": {
+            "type": "string",
+            "nullable": true
+          },
+          "durum": {
+            "type": "string",
+            "nullable": true
+          },
+          "ders": {
+            "$ref": "#/components/schemas/Dersler"
+          },
+          "ogrenci": {
+            "$ref": "#/components/schemas/Ogrenciler"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Ogrenciler": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ogrenciNo": {
+            "type": "string",
+            "nullable": true
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "soyad": {
+            "type": "string",
+            "nullable": true
+          },
+          "bolumId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "genelNotOrtalamasi": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "kayitTarihi": {
+            "type": "string",
+            "format": "date"
+          },
+          "durum": {
+            "type": "string",
+            "nullable": true
+          },
+          "engelliMi": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "engelTuru": {
+            "type": "string",
+            "nullable": true
+          },
+          "ozelGereksinimTalebi": {
+            "type": "string",
+            "nullable": true
+          },
+          "bolum": {
+            "$ref": "#/components/schemas/Bolumler"
+          },
+          "idNavigation": {
+            "$ref": "#/components/schemas/Kullanicilar"
+          },
+          "ogrenciDersleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OgrenciDersleri"
+            },
+            "nullable": true
+          },
+          "sinavYerlesimleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SinavYerlesimleri"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Roller": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "aciklama": {
+            "type": "string",
+            "nullable": true
+          },
+          "kullanicilars": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Kullanicilar"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SinavOturumIslemDto": {
+        "type": "object",
+        "properties": {
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "oturumTarihi": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "baslangicSaati": {
+            "type": "string",
+            "nullable": true
+          },
+          "bitisSaati": {
+            "type": "string",
+            "nullable": true
+          },
+          "oturumDurumu": {
+            "type": "string",
+            "nullable": true
+          },
+          "dersIds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SinavOturumlari": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "oturumTarihi": {
+            "type": "string",
+            "format": "date"
+          },
+          "baslangicSaati": {
+            "type": "string",
+            "format": "time"
+          },
+          "bitisSaati": {
+            "type": "string",
+            "format": "time"
+          },
+          "oturumDurumu": {
+            "type": "string",
+            "nullable": true
+          },
+          "gozetmenAtamalaris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GozetmenAtamalari"
+            },
+            "nullable": true
+          },
+          "sinavYerlesimleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SinavYerlesimleri"
+            },
+            "nullable": true
+          },
+          "ders": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Dersler"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "SinavYerlesimleri": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "oturumId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ogrenciId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "sinifId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "dersId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "kitapcikTurId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "sinavSayisiGrubu": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "havuzSinifiMi": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "siraNo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "yoklamaDurumu": {
+            "type": "string",
+            "nullable": true
+          },
+          "ders": {
+            "$ref": "#/components/schemas/Dersler"
+          },
+          "kitapcikTur": {
+            "$ref": "#/components/schemas/KitapcikTurleri"
+          },
+          "ogrenci": {
+            "$ref": "#/components/schemas/Ogrenciler"
+          },
+          "oturum": {
+            "$ref": "#/components/schemas/SinavOturumlari"
+          },
+          "sinif": {
+            "$ref": "#/components/schemas/Siniflar"
+          }
+        },
+        "additionalProperties": false
+      },
+      "SinifIslemDto": {
+        "type": "object",
+        "properties": {
+          "binaId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "kapasite": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bulunduguKat": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "engelliErisimiVarMi": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Siniflar": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "binaId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "ad": {
+            "type": "string",
+            "nullable": true
+          },
+          "kapasite": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bulunduguKat": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "engelliErisimiVarMi": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "bina": {
+            "$ref": "#/components/schemas/Binalar"
+          },
+          "gozetmenAtamalaris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/GozetmenAtamalari"
+            },
+            "nullable": true
+          },
+          "sinavYerlesimleris": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SinavYerlesimleri"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
